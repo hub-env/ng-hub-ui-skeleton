@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Este repositorio se ha trasladado.** El código de `ng-hub-ui-skeleton` está en [`hub-ui`](https://github.com/hub-env/hub-ui/tree/main/projects/skeleton), con los demás paquetes de Hub UI. Las incidencias y los pull requests se abren allí. El paquete de npm es el mismo.
+
 # ng-hub-ui-skeleton
 
 **Español** | [English](./README.md)
